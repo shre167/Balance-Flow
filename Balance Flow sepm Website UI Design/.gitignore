@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# env files (ignore real secrets)
+.env
+.env.*
+
+# BUT allow example file
+!.env.example
+
+# build files
+dist/
+build/
+
+# logs
+*.log
+
+# OS + editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
